@@ -1,0 +1,118 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+.main{
+    
+  
+   display: flex; 
+   justify-content: center;
+  align-items: center;
+    margin: auto;
+    margin-top:90px ;
+
+    
+}
+.green{
+ 
+
+
+width: 600px;
+    background-color: green;
+    height: 350px;
+    position: relative;
+
+}
+.red{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 20%;
+  left: 40%;
+}
+.white{
+    background-color: white;
+    height: 350px;
+    width: 600px;
+    text-align: center;
+  margin: auto;
+  margin-top: 80px;
+  position: relative;
+}
+.Orange{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(179, 74, 74);
+    border-radius: 50%;
+    position: absolute;
+    top: 20%;
+    left: 32%;
+}
+.blue{
+     background-color: blue;
+    height: 450px;
+    width: 750px;
+    text-align: center;
+  margin: auto;
+  margin-top: 80px;
+  position: relative;
+  margin-bottom: 40px;
+}
+.yellow-1{
+    height: 449px;
+    width: 84px;
+    position: absolute;
+    background-color: yellow;
+    position: absolute;
+    left: 30%;
+}
+.yellow-2{
+   height: 90px;
+    width: 750px;
+    position: absolute;
+    background-color: yellow;
+    top: 38%;
+}
+
+
+.triangle-right{
+    position: absolute;
+    top: 0%;
+  width: 0;
+  height: 0;
+  border-top: 194px solid transparent;
+  border-bottom: 194px solid transparent;
+  border-left: 240px solid red; /* color and width controls size */
+}
+.philis-1{
+    height: 130px;
+    width: 750px;
+    background-color: #000000 ;
+    text-align: center;
+}
+.philis-2{
+    height: 130px;
+    width:  750px;
+    background-color: #ffffff;
+    text-align: center;
+}
+.philis-3{
+    height: 130px;
+    width: 750px;
+    background-color: green;
+    text-align: center;
+}
+nav{
+    position: relative;
+    height: 350px;
+    width: 600px;
+    margin: auto;
+  text-align: cente;
+}
+
+
+
+
